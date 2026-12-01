@@ -1,4 +1,5 @@
 export * from './assignDefaultConfigurationSet';
+export * from './asyncLambdaRetries';
 export * from './asyncSpecifyFailureDestination';
 export * from './autoscaleRdsInstanceEnabled';
 export * from './cloudFrontNoHttp';
